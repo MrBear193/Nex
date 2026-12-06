@@ -1,2 +1,2 @@
 # Nex
-messenger
+p2p messenger
